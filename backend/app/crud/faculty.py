@@ -1,13 +1,14 @@
 from typing import Any, Dict, List, Optional, Union
 from datetime import datetime, time, date
 
-from sqlalchemy import and_, or_, func, select, update
+from sqlalchemy import and_, case, func, or_, select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload, joinedload
 
 from app.crud.base import CRUDBase
 from app.models.faculty import Faculty, FacultyAvailability, FacultyCourseAssignment, FacultyLeave
 from app.models.course import Course, CourseProgramMapping
+from app.models.program import Program
 from app.schemas.faculty import (
     FacultyCreate, 
     FacultyUpdate, 
