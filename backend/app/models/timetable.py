@@ -2,7 +2,7 @@ from sqlalchemy import Column, String, Integer, ForeignKey, Enum, DateTime, Bool
 from sqlalchemy.orm import relationship
 from sqlalchemy.dialects.postgresql import UUID, ARRAY
 import uuid
-from datetime import time
+from datetime import datetime, time
 
 from app.db.base import Base
 

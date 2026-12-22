@@ -1,5 +1,7 @@
 # SmartSchedule AI
 
+This checkout is a backend prototype. It requires the missing API router, request schemas, user models, and frontend before a fresh checkout can run the setup below.
+
 An Intelligent Timetable Generation System aligned with NEP 2020 for Multidisciplinary Education Structures.
 
 ## 🚀 Features

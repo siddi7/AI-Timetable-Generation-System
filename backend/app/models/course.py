@@ -1,4 +1,4 @@
-from sqlalchemy import Column, String, Integer, Float, Enum, ForeignKey, JSON
+from sqlalchemy import Column, String, Integer, Float, Enum, ForeignKey, JSON, Boolean
 from sqlalchemy.orm import relationship
 from sqlalchemy.dialects.postgresql import UUID
 import uuid
